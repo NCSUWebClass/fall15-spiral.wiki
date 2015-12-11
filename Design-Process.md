@@ -12,7 +12,6 @@ The third stage was a stage of polishing and refinement. During this stage, the 
 
 ### Early level designs by the art team
 ![](http://i.imgur.com/GxvnEuK.png)
-![](http://i.imgur.com/CpNkAxj.png)
 ![](http://i.imgur.com/6iedHjU.png)
 ![](http://i.imgur.com/CpNkAxj.png)
 ![](http://i.imgur.com/dBe1o35.png)
