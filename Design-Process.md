@@ -7,12 +7,12 @@ The next stage was a stage of development. During this stage, the art was more o
 The third stage was a stage of polishing and refinement. During this stage, the group made some improvements to the game, adding monsters and sound, and massively improving the quality of gameplay by finding and fixing an elusive bug that caused dropped frames. The group also completed front-facing pages, like the instructions and desktop redirect page, during this time. After this stage, the game was ready for deployment!
 
 ### Early wireframes, used to demonstrate game concepts
-![](http://imgur.com/6WSOqP2)
-![](http://imgur.com/fV0ToWf)
+![](http://i.imgur.com/6WSOqP2.png)
+![](http://i.imgur.com/fV0ToWf.png)
 
 ### Early level designs by the art team
-![](http://imgur.com/CpNkAxj)
-![](http://imgur.com/6iedHjU)
-![](http://imgur.com/dBe1o35)
-![](http://imgur.com/GxvnEuK)
-![](http://imgur.com/GxvnEuK)
+![](http://i.imgur.com/GxvnEuK.png)
+![](http://i.imgur.com/CpNkAxj.png)
+![](http://i.imgur.com/6iedHjU.png)
+![](http://i.imgur.com/CpNkAxj.png)
+![](http://i.imgur.com/dBe1o35.png)
